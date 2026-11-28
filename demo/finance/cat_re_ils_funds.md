@@ -9,7 +9,7 @@
   with global
   growth/equity/credit or inflation
   crises
-  that play out more cyclically.
+  that may play out more cyclically.
 - So, getting paid a premium/coupon to bear the risk
   could be a truly financially diversifying return stream?
 
