@@ -68,7 +68,7 @@ and the macroeconomy.
       with all other degrees of freedom held constant
       means higher go-forward expected returns
       (which is the entire
-      [point](https://www.aqr.com/Insights/Perspectives/Virtue-is-its-Own-Reward-Or-One-Mans-Ceiling-is-Another-Mans-Floor).)
+      [point](https://www.aqr.com/Insights/Perspectives/Virtue-is-its-Own-Reward-Or-One-Mans-Ceiling-is-Another-Mans-Floor)).
 
 ## Setup
 
