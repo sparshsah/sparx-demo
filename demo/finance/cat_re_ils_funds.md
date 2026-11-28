@@ -2,14 +2,14 @@
 
 ## Motivating Idea
 
-- Local natural disasters
-  can strike abruptly,
-  but aren't necessarily
-  too correlated
-  with global
-  growth/equity/credit or inflation
-  crises
-  that may play out more cyclically.
+- Local natural disasters:
+  - Can strike abruptly
+  - But aren't necessarily
+    too correlated
+    with global
+    growth/equity/credit or inflation
+    crises
+    that may play out more cyclically.
 - Property owners are "naturally short vol" here
   and may be looking to hedge
   (offload/transfer the risk).
