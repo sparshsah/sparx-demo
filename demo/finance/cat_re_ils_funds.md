@@ -11,6 +11,7 @@
   crises
   that may play out more cyclically.
 - So, getting paid a premium/coupon to bear the risk
+  (e.g. by a homeowner who is "naturally short the vol" and looking to hedge)
   could be a truly financially diversifying return stream?
 
 ### Potential Counterarguments
