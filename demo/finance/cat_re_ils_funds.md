@@ -60,6 +60,11 @@ and the macroeconomy.
     underlying likelihood
     or physical destructiveness
     of a hurricane.
+    - With that said, note that
+      a lower asset price today
+      with all other degrees of freedom held constant
+      means higher go-forward expected
+      [returns](https://www.aqr.com/Insights/Perspectives/Virtue-is-its-Own-Reward-Or-One-Mans-Ceiling-is-Another-Mans-Floor).
 
 ## Setup
 
