@@ -2,7 +2,7 @@
 
 ## Motivating Idea
 
-- E.g. Local natural disasters
+- Local natural disasters
   can strike abruptly,
   but aren't necessarily
   too correlated
@@ -10,8 +10,10 @@
   growth/equity/credit or inflation
   crises
   that may play out more cyclically.
-- So, getting paid a premium/coupon to bear the risk
-  (e.g. by a homeowner who is "naturally short the vol" and looking to hedge)
+- Property owners are "naturally short vol" here
+  and may be looking to hedge
+  (offload/transfer the risk).
+- So, getting paid a premium/coupon to bear the risk yourself
   could be a truly financially diversifying return stream?
 
 ### Potential Counterarguments
