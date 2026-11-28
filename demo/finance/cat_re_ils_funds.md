@@ -66,8 +66,9 @@ and the macroeconomy.
     - With that said, note that
       a lower asset price today
       with all other degrees of freedom held constant
-      means higher go-forward expected
-      [returns](https://www.aqr.com/Insights/Perspectives/Virtue-is-its-Own-Reward-Or-One-Mans-Ceiling-is-Another-Mans-Floor).
+      means higher go-forward expected returns
+      (which is the entire
+      [point](https://www.aqr.com/Insights/Perspectives/Virtue-is-its-Own-Reward-Or-One-Mans-Ceiling-is-Another-Mans-Floor).)
 
 ## Setup
 
