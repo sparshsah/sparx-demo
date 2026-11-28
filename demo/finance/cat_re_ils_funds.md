@@ -211,6 +211,7 @@ In this hypothetical niche asset class:
 ### What do AQR and PIMCO know that we don't?
 
 - AQR
+  - Quant geeks with a "risk cannot be created or destroyed, only transferred" philosophy
   - Tale:
     - launched AQR Re in this space around 2011
       - hired a bunch of industry veterans
@@ -221,6 +222,7 @@ In this hypothetical niche asset class:
       - citing only a corporate-safe excuse
         about operational complexity and strategy capacity.
 - Allianz/PIMCO
+  - The "if it pays a coupon, we'll find a way to price it" guys
   - Tale:
     - launched their own ILS platform around 2019
       - *also* hired a bunch of industry veterans
