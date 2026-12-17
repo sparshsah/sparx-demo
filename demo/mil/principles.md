@@ -20,6 +20,10 @@ Authority, Leadership, and Strategy:
   "injuries ought to be done...")
 
 Operations and Tactics:
+- "two is one, one is none" -- quasi-paradoxically,
+  if something is critical,
+  be prepared to proceed without it
+  (an approach path closes, a piece of equipment fails, etc)
 - the "OODA loop"
   ([Col John Boyd of USAF](https://www.maxwell.af.mil/News/Display/Article/420819/ooda-loop-makes-its-mark-on-maxwell/))
 - "festina lente" ("make haste, slowly")
