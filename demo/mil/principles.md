@@ -4,6 +4,8 @@
   - related:
     "even a good decision, if made for the wrong reasons, can be a wrong decision"
     (from, of all places, Disney's Pirates of the Caribbean movie)
+- all plans are worthless, but the process of planning is invaluable
+  (Eisenhower)
 - the OODA loop
   (USAF)
 - "festina lente"
