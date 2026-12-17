@@ -1,14 +1,20 @@
 # Principles with Roots in Military Philosophy but Applications in Regular Life
 
+Authority and Leadership:
 - importance of establishing and respecting a clear chain of command
   - related:
     "even a good decision, if made for the wrong reasons, can be a wrong decision"
     (from, of all places, Disney's Pirates of the Caribbean movie)
+- all plans are worthless, but the process of planning is invaluable
+  ([Eisenhower](https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference))
 - "commander's intent" leadership -- the pattern of articulating an order with
   a "why", a "what"/"how", and an "end state"
   (e.g. [Col Hise Gibson at Harvard](https://www.youtube.com/watch?v=RvUW2-oUOGo))
-- all plans are worthless, but the process of planning is invaluable
-  ([Eisenhower](https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference))
+- inflict necessary-yet-unpleasant things all at once,
+  but dispense sweet things only a little at a time
+  (Machiavelli's advice on maintaining morale)
+
+Operations:
 - the "OODA loop"
   ([Col John Boyd of USAF](https://www.maxwell.af.mil/News/Display/Article/420819/ooda-loop-makes-its-mark-on-maxwell/))
 - "festina lente" ("make haste, slowly")
@@ -18,8 +24,5 @@
 - "recon by force" -- sometimes the fastest way to resolve uncertainty
   is to undertake a limited, controlled action and observe the response,
   rather than endlessly casing the joint
-- inflict necessary-yet-unpleasant things all at once,
-  but dispense sweet things only a little at a time
-  (Machiavelli's advice on maintaining morale)
 - "never interrupt your enemy when he is making a mistake"
   (possibly Napoleon?)
