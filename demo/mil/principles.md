@@ -4,6 +4,9 @@
   - related:
     "even a good decision, if made for the wrong reasons, can be a wrong decision"
     (from, of all places, Disney's Pirates of the Caribbean movie)
+- "commander's intent" leadership -- the pattern of articulating an order with
+  a "why", a "what"/"how", and an "end state"
+  (e.g. [Col Hise Gibson at Harvard](https://www.youtube.com/watch?v=RvUW2-oUOGo))
 - all plans are worthless, but the process of planning is invaluable
   (Eisenhower)
 - the OODA loop
