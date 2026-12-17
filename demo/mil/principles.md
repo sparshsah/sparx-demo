@@ -4,7 +4,8 @@ Authority and Leadership:
 - importance of establishing and respecting a clear chain of command
   - related:
     "even a good decision, if made for the wrong reasons, can be a wrong decision"
-    (from, of all places, Disney's Pirates of the Caribbean movie)
+    (from, of all places, Disney's Pirates of the Caribbean movie) -- similarly,
+    even a good decision, if made without coordination, can be a bad decision
 - "all plans are worthless, but the process of planning is invaluable"
   ([Eisenhower](https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference),
   "the statement I heard long ago in the Army...")
