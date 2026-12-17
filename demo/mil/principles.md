@@ -1,6 +1,6 @@
 # Principles with Roots in Military Philosophy but Applications in Regular Life
 
-Authority and Leadership:
+Authority, Leadership, and Strategy:
 - importance of establishing and respecting a clear chain of command
   - related:
     "even a good decision, if made for the wrong reasons, can be a wrong decision"
@@ -19,7 +19,7 @@ Authority and Leadership:
   toward the end,
   "injuries ought to be done...")
 
-Operations:
+Operations and Tactics:
 - the "OODA loop"
   ([Col John Boyd of USAF](https://www.maxwell.af.mil/News/Display/Article/420819/ooda-loop-makes-its-mark-on-maxwell/))
 - "festina lente" ("make haste, slowly")
