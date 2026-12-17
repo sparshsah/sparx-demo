@@ -8,15 +8,15 @@
   a "why", a "what"/"how", and an "end state"
   (e.g. [Col Hise Gibson at Harvard](https://www.youtube.com/watch?v=RvUW2-oUOGo))
 - all plans are worthless, but the process of planning is invaluable
-  (Eisenhower)
-- the OODA loop
-  (USAF)
-- "festina lente"
+  ([Eisenhower](https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference))
+- the "OODA loop"
+  ([Col John Boyd of USAF](https://www.maxwell.af.mil/News/Display/Article/420819/ooda-loop-makes-its-mark-on-maxwell/))
+- "festina lente" ("make haste, slowly")
   (adopted as a motto by, among others, Augustus Caesar)
 - "slow is smooth, smooth is fast"
   (general US military ops)
-- inflict unpleasant things all at once
+- inflict necessary-yet-unpleasant things all at once,
   but dispense sweet things only a little at a time
   (Machiavelli's advice on maintaining morale)
-- never interrupt your enemy when he is making a mistake
+- "never interrupt your enemy when he is making a mistake"
   (possibly Napoleon?)
