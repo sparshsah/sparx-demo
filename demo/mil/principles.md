@@ -15,6 +15,9 @@
   (adopted as a motto by, among others, Augustus Caesar)
 - "slow is smooth, smooth is fast"
   (general US military ops)
+- "recon by force" -- sometimes the fastest way to resolve uncertainty
+  is to undertake a limited, controlled action and observe the response,
+  rather than endlessly casing the joint
 - inflict necessary-yet-unpleasant things all at once,
   but dispense sweet things only a little at a time
   (Machiavelli's advice on maintaining morale)
