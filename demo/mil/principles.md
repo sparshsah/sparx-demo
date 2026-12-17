@@ -6,13 +6,17 @@ Authority and Leadership:
     "even a good decision, if made for the wrong reasons, can be a wrong decision"
     (from, of all places, Disney's Pirates of the Caribbean movie)
 - all plans are worthless, but the process of planning is invaluable
-  ([Eisenhower](https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference))
+  ([Eisenhower](https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference),
+  "the statement I heard long ago in the Army...")
 - "commander's intent" leadership -- the pattern of articulating an order with
   a "why", a "what"/"how", and an "end state"
   (e.g. [Col Hise Gibson at Harvard](https://www.youtube.com/watch?v=RvUW2-oUOGo))
 - inflict necessary-yet-unpleasant things all at once,
   but dispense sweet things only a little at a time
-  (Machiavelli's advice on maintaining morale)
+  (Machiavelli's advice on maintaining morale,
+  from [The Prince, Chapter 8](https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#chap08),
+  toward the end,
+  "injuries ought to be done...")
 
 Operations:
 - the "OODA loop"
