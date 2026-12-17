@@ -9,7 +9,7 @@ Authority, Leadership, and Strategy:
 - "all plans are worthless, but the process of planning is invaluable"
   ([Eisenhower](https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference),
   "the statement I heard long ago in the Army...")
-- "commander's intent" leadership -- the pattern of articulating an order with
+- "commander's intent" -- the pattern of articulating an order with
   a "why", a "what"/"how", and an "end state"
   (e.g. [Col Hise Gibson at Harvard](https://www.youtube.com/watch?v=RvUW2-oUOGo))
 - inflict necessary-yet-unpleasant things all at once,
