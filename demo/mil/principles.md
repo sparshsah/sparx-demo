@@ -11,9 +11,10 @@ Authority, Leadership, and Strategy:
   "the statement I heard long ago in the Army...")
 - "commander's intent" -- the pattern of articulating an order with
   a "why", a "what"/"how", and an "end state"
-  (e.g. [Col Hise Gibson at Harvard](https://www.youtube.com/watch?v=RvUW2-oUOGo))
+  (e.g. [Col Hise Gibson at Harvard](https://www.youtube.com/watch?v=RvUW2-oUOGo)) -- not merely to be "kind",
+  but to promote alignment and effectiveness
 - inflict necessary-yet-unpleasant things all at once,
-  but dispense sweet things only a little at a time
+  but dispense sweet things as random little surprises
   (Machiavelli's advice on maintaining morale,
   from [The Prince, Chapter 8](https://www.gutenberg.org/files/1232/1232-h/1232-h.htm#chap08),
   toward the end,
